@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "generated_at": "2026-06-18T16:35:58.506014+00:00",
+    "data_mode": "real",
+    "notes": [
+      "All values in this file are derived from live source responses fetched during this run.",
+      "No synthetic or fallback market values are included."
+    ]
+  },
+  "us_markets": {
+    "provider": "Yahoo Finance",
+    "symbol": "^GSPC",
+    "date": "2026-06-18",
+    "value": 7494.8599,
+    "previous_value": 7420.1001,
+    "change_pct": 1.0075
+  },
+  "brent": {
+    "provider": "Yahoo Finance",
+    "symbol": "BZ=F",
+    "date": "2026-06-18",
+    "value": 77.69,
+    "previous_value": 79.55,
+    "change_pct": -2.3382
+  },
+  "news_sentiment": {
+    "india": 0.055,
+    "global": -0.057
+  },
+  "geopolitical_factors": [
+    {
+      "factor": "Global risk coverage",
+      "impact": "neutral",
+      "detail": "Derived from live global-risk headline coverage. Article count: 100. Sentiment score: -0.057."
+    },
+    {
+      "factor": "Oil and commodity pressure",
+      "impact": "positive",
+      "detail": "Derived from Brent crude change and overlapping global commodity coverage. Article count: 100. Sentiment score: +0.779."
+    }
+  ],
+  "domestic_factors": [
+    {
+      "factor": "India macro and market coverage",
+      "impact": "neutral",
+      "detail": "Derived from live India-focused headline coverage. Article count: 100. Sentiment score: +0.055."
+    },
+    {
+      "factor": "US equity spillover",
+      "impact": "positive",
+      "detail": "Derived from the latest US equity move. Article count: 100. Sentiment score: +0.504."
+    }
+  ],
+  "article_counts": {
+    "india_market": 100,
+    "global_risk": 100
+  },
+  "headlines": {
+    "india_market": [
+      {
+        "title": "Indian stock markets remain closed on account of Good Friday | Akashvani News - Newsonair",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHFzTXo5azNDUkNSNG1zbTJiQTFFMnZjUk5tbi05a0ROUzB0NnNMVEpIXzkyTVFPT1B5NWFTMHh6VDRYaTJxcmdTcS1LUlhaSWJWQkxCaDlnWV9abU5ibEZaS2ZBSnZhRktUOTc2aXhXTTJxVURaRElHWDhScUFkZjdDSlQzMWxsdExLaDlXbw?oc=5",
+        "published_at": "Thu, 18 Jun 2026 12:16:37 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "India\u2019s largest stock exchange files for IPO as mega-listings gather pace - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qLWh2ZF91aVkyQzdHS0llUkNTTlFNdmQyVVFDRlRLWGlIeHQ5QnRwcFYyX3dOSjAtUnJyNEM2V29xaUZHV0lHc09WRzJ1WGM4MEtfRndNcHF2VFVBbUluTzIyYmhVNUVyZmJ3RUlaU2bSAXZBVV95cUxQVTAwUDY1YWp1ZnJ4RXFZeEpBNWktbzBLbUtNWlBnMVBoY3c2aFk2Z1Y5eS0yNjQ2cWdsdFpyR0ZISlpNcVBFSjk0VlBwZ0NiQ2RTZzBCbkRncDh5YUVmczhVMUpmTkFuOHpRMGVFdkZYSkJVQVBB?oc=5",
+        "published_at": "Thu, 18 Jun 2026 02:50:00 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "India stocks higher at close of trade; Nifty 50 up 0.34% - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlpWbDVyaWUxN29CWEp0b1Q5U1dITlRzelU1dnhLUTE5czlwc3VLWnBVYTktTlptWE9DelltYXM2akVFM1FMTngzVjJ0a3Y3cGVTcVQ0SUw0R0VMUzdmN01KYUlrV2lHWnE0YmJ1SE5ZM05nNVlkXzB3SnBHalpfcEZBM2NoaVV5d2lxWjh1TGZNMWZaVmhYQ0FWOG51Zi1hRUJIcEZ3MTZxX3FRZ3hj?oc=5",
+        "published_at": "Thu, 18 Jun 2026 10:31:58 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "Share Market Today: Nifty 50, Bank Nifty Prediction | June 18, 2026 - Liquide Blog",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUzBrZUg1NVl2Q2paa2pPUUp6QmRwSi03clB2S05tNDNMY1Y1Z0Q3YXIzZXFob2VuVHR3a0Z2U3ZodFVCN29uUmxMZDVqU2ljQmlKbktnLXlMbmZWNHg0R1c5cFdpQlJFYUVjc2N5M3RUaGE3bTdSUFRlRXVGQ2h6aQ?oc=5",
+        "published_at": "Thu, 18 Jun 2026 11:55:19 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "Nifty 50, Sensex prediction today: Check how Indian stock market is expected to trade on 18 June after US Fed policy - Mint",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUks5T2pJSmtBdFZiY0pnUjE4QmRRVk93R21seF8yOWwyZGN1RnJSLVEtaXN4WDl2OHV0ODNwVURPaWUzRGpyMGp3dXNiQ0ZaV2VpQ2hJTXYzNHZ5cGJMU1hnTnJyN2Yzc1BFaF82dWVpbFducmd4U3ZWMTZSeGtuYXprelozblB5SWQyaFRFcHRjZ3d0MkxvbmNIU1Y2YTdWMnM0R0l0QlhpN3N1UzMtcU5Cb1JYZVRZT1NhMlBuTXZHS1N1bG94ek90RzZ1eTlubjhxbHFzSjN4UU1VRGNtTVM2Q0F2b21nNDJJRkhWUGE4RU5YdDFzcVRKNEFNVl9vdVREcExWYmFtN2dpa2VRV3lR0gGXAkFVX3lxTE8tVWlRUjY0d2V3WnkzemxfbkowSWkxR096dnhqOGc1ZUtna0l1NDY3SEhweDhqXzNRN1hNLWotV05fRElmTC03T2pfWl82TlJHWEJxUGJhY2U3enBYUF9Vbnp4RG9xeDVtMlhsY0hhaDc4ejMwZm9lcUk0Tk9WcDA1NEsySERITm94cEYtM2M2S0FyWW4zNm9STlJxdGFCVmFLTXVmdGlpcmNmZWlscVBXSzBvZWRpRlplYjlTbFpGWENYcUJJY2JWZ2daWGwxcVNuM3RtSU9Ka05yaVR2eTlkeVpRck9aMXVUci10OHFsSnZxb2I5SXJwcV8wX2JwWEtKT1h3bFhQVGpERWNRVHcwU1kwV0NnYw?oc=5",
+        "published_at": "Thu, 18 Jun 2026 02:01:46 GMT",
+        "source": "Google News RSS"
+      }
+    ],
+    "global_risk": [
+      {
+        "title": "The Fed - June 16-17, 2026 FOMC Meeting - Federal Reserve (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wajRNbjQxOGZzWmxHaDhEY3oyVUs3RnNja29rd0RjUmJrdlBMSWk2aklWb295Y1BNeHE2Nm16QlRwcHVfQ3RHWm9uUkFraVhoU1dpOXRvdXM0ckJQR0p4QWhXWkVNZUNBd0lraTZiNHF3b2tWaG9iTHh3?oc=5",
+        "published_at": "Wed, 17 Jun 2026 23:02:11 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "Federal Reserve policymakers show support for rate hikes as Warsh reins in guidance - AP News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1NBclF1MkF3bkJBNGNLbGpCaWVYMnNadFNpZk1wQjhnenhtMG0ya3FHbkhkdzJDTHB3MEtybmN6YzZlN29SUmpDekMxeUlPZzhJamYyaXVkVmJGV2dweGdJZ2NDdl9EdmhlWHlYaG43SFg4X3o1NXVfc2dMR05hMTI3N3F2b1ZTMlpBOGZ5TjhZVGNJSTNHVWpHaDFNc3A1NWw4Sg?oc=5",
+        "published_at": "Wed, 17 Jun 2026 21:54:00 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "Federal Reserve holds interest rates steady as Trump\u2019s new chairman faces fresh inflation woes - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdERIN3pDeThkLVR4YkNjUmF0WTlyR2RoZ0V4RzdxdDMxQlZJaEhPLXpBUXJ4VUsxZld1TTZ5Wk0xRXBMNHZ1dHBrbFVJM3FwQy1tUnZ4SU5VVTlxbldQcDZtNl9JRzdYUnRPaFR2TXAtWHJYWGZfUVRUWHVKRXAyVmlSMDFxcnRnRThlVGhkNURiVjhK?oc=5",
+        "published_at": "Wed, 17 Jun 2026 20:08:22 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "Federal Reserve holds interest rates steady and hints at rate hike later this year - NPR",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3NQY1lZdW5hdzBoUUpNYm5PVGRscEtwbGU4ZjlQRVZ5Rk8xempQVzg4QS1PUFpaanVDSEc3V1NoMFZsTVB6UXZxYjBLLVNLUDdIYm50VE1FXzA2Q2t0VGhNNkNsMm1DUFFiZ2tSZzQ1TktveWF5YlRla0MyVTlvN0RxWWdidw?oc=5",
+        "published_at": "Wed, 17 Jun 2026 18:34:51 GMT",
+        "source": "Google News RSS"
+      },
+      {
+        "title": "US Federal Reserve holds rates steady under new chair Warsh - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3c5cXgydnhwSFlrWmlyVjJobnRCbFkxaHg2c3NtTEl6Z2VLSGNIMXN3dmlKS2JZSF9Gc2p1TTVrd1hEcVdxSzBRaU13RVh1eTJRLW1pRkp0cHdKbk9FSU5SZ2FncC1ZangzQzZkZjFSaHNRWm94TlNROExtSm56Zk1qckpwT1JweWVKV1daY0tUMk03eFZJakRpMjNBVzl5N1NEQzFn0gGrAUFVX3lxTE1wYkYxa2NtTktYZkMyQ3VCSG5vYkw3UkE1cGpqaTRwOXE1MVpsd1ZfbDA2X3lGOEF5WG51SHFBbEhXbWs1enFfS1k2ZWRDMzVUU21sT2RMbC04VkoxUXk0Z1pYMVpWejF0ZGNyaUpiVWxjLWZYWVVBU28tb082QWlwT29PX1o3ekFTUk1fdTdGb3drUm5FOEIzZEc3UGlCRjhaUDlsS3Y0Yk8wMA?oc=5",
+        "published_at": "Wed, 17 Jun 2026 19:48:09 GMT",
+        "source": "Google News RSS"
+      }
+    ]
+  },
+  "news_sources": {
+    "india_market": [
+      "Google News RSS"
+    ],
+    "global_risk": [
+      "Google News RSS"
+    ]
+  },
+  "provider_failures": {
+    "india_market": [
+      "GDELT failed for india_market: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+    ],
+    "global_risk": [
+      "GDELT failed for global_risk: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+    ]
+  },
+  "provenance": [
+    {
+      "provider": "Google News RSS",
+      "query": "India stock market OR Nifty OR RBI OR rupee OR inflation",
+      "records": 100,
+      "url": "https://news.google.com/rss/search?q=India+stock+market+OR+Nifty+OR+RBI+OR+rupee+OR+inflation&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "provider": "Google News RSS",
+      "query": "war OR tariff OR sanctions OR oil OR inflation OR Federal Reserve",
+      "records": 100,
+      "url": "https://news.google.com/rss/search?q=war+OR+tariff+OR+sanctions+OR+oil+OR+inflation+OR+Federal+Reserve&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "provider": "Yahoo Finance",
+      "symbol": "^GSPC",
+      "records": 23,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/^GSPC?range=1mo&interval=1d"
+    },
+    {
+      "provider": "Yahoo Finance",
+      "symbol": "BZ=F",
+      "records": 23,
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=1mo&interval=1d"
+    }
+  ]
+}
